@@ -14,17 +14,24 @@
 @import "components/badge.css";
 @import "components/icon-row.css";
 @import "components/no-mobile.css";
+@import "components/search-engine.css";
 
 /* Screens */
 @import "screens/login.css";
+@import "screens/friends.css";
 
 
 body{
-    background-color: var(--purple);
+    height: 100vh;
+    width: 100vw;
+    background: radial-gradient(circle at top right, var(--dark-teal) 0%,var(--dark-purple) 30%) no-repeat fixed;
     color:#ffffff;
     font-family: "Roboto", sans-serif;
+    overflow-y: scroll;
+    overflow-x: hidden;
 }
 
 .main-screen {
     padding: 0px var(--horizontal-space);
+    box-sizing: border-box;
 }

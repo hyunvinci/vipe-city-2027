@@ -7,7 +7,11 @@
     --light-green: #63B95A;
     --light-blue: #58A8CD;
     --light-purple: #403E6B;
+    --neon-teal: #42C3D6;
     --hot-pink: #EF559D;
+    --dark-teal: #112C41;
+    --dark-purple: #0E0A1F;
+
     --horizontal-space: 25px;
     --main-border: 1px solid rgba(0,0,0,0.3);
 }

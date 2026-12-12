@@ -9,11 +9,18 @@
 .screen-header__title {
     font-size: 32px;
     font-weight: 600;
+    color: var(--hot-pink);
+    text-shadow: 
+        0 0 2px var(--light-gray),
+        0 0 4px var(--hot-pink),
+        0 0 10px var(--purple);
 }
 
 .screen-header__icons span {
-    margin-left: 25px;
+    margin-left: 16px;
     cursor: pointer;
+    color: var(--neon-teal);
+    
 }
 
 @keyframes rotateCog {
