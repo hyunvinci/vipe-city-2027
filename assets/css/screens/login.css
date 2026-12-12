@@ -121,7 +121,7 @@
     background-color: var(--yellow);
     cursor: pointer;
     padding: 12px 0px;
-    border-radius: 5px;
+    border-radius: 10px;
     background: linear-gradient(
         to right,
         var(--hot-pink) 0%,
