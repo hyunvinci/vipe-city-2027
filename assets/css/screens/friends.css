@@ -1,0 +1,83 @@
+.friends-screen {
+    padding: 0px var(--horizontal-space);
+}
+
+.friends-screen__channel {
+    margin-top: 25px;
+    border-top: var(--main-border);
+    padding-top: 15px;
+}
+
+.friends-screen__channel-header {
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: space-between;
+    color: rgba(255,255,255,0.6);
+}
+
+.friends-screen__channel .user-component__subtitle{
+    opacity: 0.6;
+}
+
+.friends-screen__channel.online-friends .friends-screen__channel-header{
+    color: var(--light-blue);
+    font-weight: 600;
+}
+
+.online {
+    color: var(--light-green);
+}
+
+.friends-screen__channel.online-friends .user-component__communicate{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap:10px
+}
+
+.friends-screen__channel.online-friends .user-component__communicate button{
+    border-radius: 50%;
+    padding:8px;
+    border: 1px solid var(--gray);
+}
+.friends-screen__channel.online-friends .user-component__communicate button:nth-of-type(1){
+    color: var(--hot-pink);
+    border-color: var(--hot-pink);
+    box-shadow: 0 0 8px var(--hot-pink), inset 0 0 6px var(--hot-pink);
+}
+.friends-screen__channel.online-friends .user-component__communicate button:nth-of-type(2){
+    color: var(--light-blue);
+    border-color: var(--light-blue);
+    box-shadow: 0 0 8px var(--light-blue), inset 0 0 6px var(--light-blue);
+}
+
+.friends-screen__channel.offline-friends {
+    opacity:0.6;
+}
+
+@keyframes hideSplashScreen {
+    from {
+        opacity: 1;
+    }
+    to {
+        opacity: 0;
+        visibility: hidden;
+    }
+}
+
+#splash-screen {
+    background: url('../../images/splash.png') no-repeat center top / cover var(--purple);
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    top:0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "MuseoModerno", sans-serif;
+    font-size: 80px;
+    font-weight: 900;
+    text-transform: uppercase;
+    animation: hideSplashScreen 0.3s ease-in-out forwards;
+    animation-delay: 2s;
+}

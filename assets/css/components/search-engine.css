@@ -1,0 +1,26 @@
+.search__engine {
+    padding: 0 25px;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+}
+
+.search__engine .search__engine-box {
+    width: 100%;
+    border: 1px solid var(--light-purple);
+    border-radius: 12px;
+    padding: 10px 16px;
+    box-sizing: border-box;
+    background: var(--purple);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    color: var(--gray);
+}
+
+.search__engine input{
+    width: 100%;
+    border: none;
+    background: none;
+    color: #ffffff;
+}
