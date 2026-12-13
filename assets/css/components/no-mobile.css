@@ -1,14 +1,37 @@
 #no-mobile {
-    position: absolute;
+    position: fixed;
     z-index: 99;
     width: 100vw;
     height: 100vh;
-    background-color: var(--yellow);
+    background: 
+        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url('./../../images/background_no_screen.png') no-repeat center top / cover;
     display: flex;
     justify-content: center;
     align-items: center;
-    font-size: 30px;
     top:0;
+}
+
+@keyframes neonPulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+}
+
+#no-mobile span {
+    font-size: 4rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    color: var(--neon-teal);
+    text-shadow: 
+        0 0 2px #ffffff,
+        0 0 8px var(--neon-teal),
+        0 0 18px var(--neon-teal),
+        0 0 32px var(--purple);
+    animation: neonPulse 2s ease-in-out infinite;
 }
 
 @media screen and (max-width:645px) {
