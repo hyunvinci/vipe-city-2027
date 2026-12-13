@@ -14,17 +14,17 @@
   </head>
   <body>
     <div class="status-bar">
+      <!-- status left -->
       <div class="status-bar__column">
-        <span>No Service</span>
+        <span>10:43 PM</span>
+      </div>
+
+      <!-- status right -->
+      <div class="status-bar__column">
+        <i class="fa-solid fa-signal"></i>
         <i class="fas fa-wifi"></i>
-      </div>
-      <div class="status-bar__column">
-        <span>18:43</span>
-      </div>
-      <div class="status-bar__column">
-        <span>110%</span>
+        <span class="status-bar__column__battery-percentage">99</span>
         <i class="fa-solid fa-battery-full fa-lg"></i>
-        <i class="fa-solid fa-bolt-lightning"></i>
       </div>
     </div>
 
@@ -38,23 +38,210 @@
       </div>
     </header>
 
-    <main class="main-screen">
+    <div class="search__engine">
+      <div class="search__engine-box">
+        <a href="#">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </a>
+        <input
+          name="search"
+          type="text"
+          placeholder="Search chats, contacts, crews..."
+        />
+        <a href="#">
+          <i class="fa-solid fa-sliders"></i>
+        </a>
+      </div>
+    </div>
+
+    <main class="main-screen chats-screen">
+      <div class="friends-screen__channel-header">
+        <span>active contacts</span>
+      </div>
+      <div class="user-component">
+        <div class="contacts">
+          <div class="user-component__contacts">
+            <div class="user-component__contacts__contact">
+              <img
+                src="./assets/images/profiles/mikari.png"
+                class="user-component__avatar user-component__avatar"
+              />
+              <span>Mikari</span>
+            </div>
+            <div class="user-component__contacts__contact">
+              <img
+                src="./assets/images/profiles/lucia.png"
+                class="user-component__avatar user-component__avatar"
+              />
+              <span>Lucia</span>
+            </div>
+            <div class="user-component__contacts__contact">
+              <img
+                src="./assets/images/profiles/white.png"
+                class="user-component__avatar user-component__avatar"
+              />
+              <span>White</span>
+            </div>
+            <div class="user-component__contacts__contact">
+              <img
+                src="./assets/images/profiles/kanako.png"
+                class="user-component__avatar user-component__avatar"
+              />
+              <span>Kanako</span>
+            </div>
+            <div class="user-component__contacts__contact">
+              <img
+                src="./assets/images/profiles/manny.png"
+                class="user-component__avatar user-component__avatar"
+              />
+              <span>Manny</span>
+            </div>
+            <div class="user-component__contacts__contact">
+              <img
+                src="./assets/images/profiles/valentine.png"
+                class="user-component__avatar user-component__avatar"
+              />
+              <span>Valentine</span>
+            </div>
+          </div>
+        </div>
+      </div>
       <a href="chat.html">
         <div class="user-component">
           <div class="user-component__column">
             <img
-              src="https://avatars.githubusercontent.com/u/15980766?v=4"
+              src="./assets/images/profiles/mikari.png"
               class="user-component__avatar user-component__avatar"
             />
             <div class="user-component__text">
-              <h4 class="user-component__title">Mackgoo</h4>
+              <h4 class="user-component__title">Mikari</h4>
               <h6 class="user-component__subtitle">
-                Please check My Kokoa Info
+                Hey, babe. Push day? I made your meal.
+              </h6>
+            </div>
+          </div>
+          <div class="user-component__column">
+            <span class="user-component__time">2m ago</span>
+            <div class="badge">3</div>
+          </div>
+        </div>
+      </a>
+      <a href="chat.html">
+        <div class="user-component">
+          <div class="user-component__column">
+            <img
+              src="./assets/images/profiles/lucia.png"
+              class="user-component__avatar user-component__avatar"
+            />
+            <div class="user-component__text">
+              <h4 class="user-component__title">Lucia</h4>
+              <h6 class="user-component__subtitle">
+                Mack, mom asked if you're with Mikari now. Call her back.
               </h6>
             </div>
           </div>
           <div class="user-component__column">
             <span class="user-component__time">21:22</span>
+            <div class="badge">1</div>
+          </div>
+        </div>
+      </a>
+      <a href="chat.html">
+        <div class="user-component">
+          <div class="user-component__column">
+            <img
+              src="./assets/images/profiles/white.png"
+              class="user-component__avatar user-component__avatar"
+            />
+            <div class="user-component__text">
+              <h4 class="user-component__title">White</h4>
+              <h6 class="user-component__subtitle">
+                Just dropped the back at Ocean Drive, kid.
+              </h6>
+            </div>
+          </div>
+          <div class="user-component__column">
+            <span class="user-component__time">21:22</span>
+            <div class="badge">1</div>
+          </div>
+        </div>
+      </a>
+      <a href="chat.html">
+        <div class="user-component">
+          <div class="user-component__column">
+            <img
+              src="./assets/images/profiles/manny.png"
+              class="user-component__avatar user-component__avatar"
+            />
+            <div class="user-component__text">
+              <h4 class="user-component__title">Manny</h4>
+              <h6 class="user-component__subtitle">
+                Yo, man. Diego is waiting at the gym.
+              </h6>
+            </div>
+          </div>
+          <div class="user-component__column">
+            <span class="user-component__time">21:22</span>
+            <div class="badge">1</div>
+          </div>
+        </div>
+      </a>
+      <a href="chat.html">
+        <div class="user-component">
+          <div class="user-component__column">
+            <img
+              src="./assets/images/profiles/kanako.png"
+              class="user-component__avatar user-component__avatar"
+            />
+            <div class="user-component__text">
+              <h4 class="user-component__title">Kanako</h4>
+              <h6 class="user-component__subtitle">
+                Mika wants to talk to you. Better stop by.
+              </h6>
+            </div>
+          </div>
+          <div class="user-component__column">
+            <span class="user-component__time">20:01</span>
+            <div class="badge">1</div>
+          </div>
+        </div>
+      </a>
+      <a href="chat.html">
+        <div class="user-component">
+          <div class="user-component__column">
+            <img
+              src="./assets/images/profiles/connie.png"
+              class="user-component__avatar user-component__avatar"
+            />
+            <div class="user-component__text">
+              <h4 class="user-component__title">Connie</h4>
+              <h6 class="user-component__subtitle">
+                Drop point is clear. Lay low.
+              </h6>
+            </div>
+          </div>
+          <div class="user-component__column">
+            <span class="user-component__time">Yesterday</span>
+            <div class="badge">1</div>
+          </div>
+        </div>
+      </a>
+      <a href="chat.html">
+        <div class="user-component">
+          <div class="user-component__column">
+            <img
+              src="./assets/images/profiles/valentine.png"
+              class="user-component__avatar user-component__avatar"
+            />
+            <div class="user-component__text">
+              <h4 class="user-component__title">Valentine</h4>
+              <h6 class="user-component__subtitle">
+                Sir, our buyers wants 100 more units.
+              </h6>
+            </div>
+          </div>
+          <div class="user-component__column">
+            <span class="user-component__time">Yesterday</span>
             <div class="badge">1</div>
           </div>
         </div>

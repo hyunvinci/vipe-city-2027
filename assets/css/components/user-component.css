@@ -30,7 +30,7 @@
 .user-component__subtitle {
     margin-top: 8px;
     font-size: 17px;
-    color: var(--light-gray);
+    color: var(--dark-gray);
 }
 
 .user-component__subtitle svg {
@@ -62,6 +62,7 @@
 .user-component__time {
     display: block;
     margin-bottom: 10px;
+    color: var(--dark-gray);
 }
 
 .user-component.vertical {
@@ -118,4 +119,36 @@
 .user-component__communicate button {
     color: rgba(255,255,255,0.4);
     font-size:16px;
+}
+
+.contacts {
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+}
+.contacts::-webkit-scrollbar {
+    display: none;
+}
+
+.user-component__contacts {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+    width: max-content;
+}
+
+.user-component__contacts__contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.user-component__contacts__contact .user-component__avatar {
+    margin-right: 0;
 }
