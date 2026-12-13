@@ -17,7 +17,7 @@
 }
 
 .screen-header__icons span {
-    margin-left: 16px;
+    margin-left: 6px;
     cursor: pointer;
     color: var(--neon-teal);
     

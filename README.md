@@ -1,5 +1,7 @@
 # VIPE CITY COMM
 
+**English** | [한국어](README_KO.md)
+
 A mobile-only chat UI for a fictional crew in a neon beach town. It is built with plain HTML and CSS: no framework, no build step, no backend.
 
 ## Motivation
@@ -99,6 +101,7 @@ Open <http://localhost:8000>, then turn on your browser's device toolbar (in Chr
 ├── find.html        # Find
 ├── more.html        # More
 ├── settings.html    # Settings
+├── README_KO.md     # Korean README
 ├── assets/
 │   ├── css/         # styles.css, variables.css, components/, screens/
 │   └── images/      # Backgrounds, profiles, chat photos
