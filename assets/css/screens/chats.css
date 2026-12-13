@@ -1,0 +1,14 @@
+.chats-screen {
+    height:73vh;
+    overflow-y:scroll;
+}
+
+.chats-screen>a:not(:last-child) .user-component{
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid var(--dark-gray);
+}
+.chats-screen>a:nth-of-type(1) .user-component{
+    padding-top: 20px;
+    border-top: 1px solid var(--dark-gray);
+}
