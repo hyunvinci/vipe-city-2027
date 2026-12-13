@@ -69,7 +69,9 @@
 }
 
 #splash-screen {
-    background: url('../../images/splash.png') no-repeat center top / cover var(--purple);
+    background: 
+        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url('../../images/splash.png') no-repeat center top / cover var(--purple);
     position: fixed;
     width: 100vw;
     height: 100vh;
